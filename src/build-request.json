@@ -1,0 +1,152 @@
+{
+  "kind": "build_request",
+  "title": "Create cooking time management game",
+  "projectName": "Kitchen Rush",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a game where players manage multiple cooking timers for different dishes simultaneously",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create cooking time management game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Players can start cooking multiple dishes at once",
+        "Each dish has its own countdown timer visible on screen",
+        "Players must complete actions before timers run out"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a visual cooking station interface where players can see all active dishes and their timers",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "cooking time management game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Display multiple cooking stations or pots on screen",
+        "Show countdown timers prominently for each active dish",
+        "Visual indicators show cooking progress (e.g., color changes, animations)"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create game mechanics where dishes burn or fail if not completed in time, affecting player score",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "time management game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dishes automatically fail when timer reaches zero without player action",
+        "Failed dishes reduce player score or health",
+        "Successfully completed dishes award points"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement progressive difficulty with increasing number of simultaneous dishes and faster timers",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "time management game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Game starts with simple recipes and few dishes",
+        "Difficulty increases as player progresses (more dishes, shorter timers)",
+        "Player can track their current level or wave"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add player interaction controls to start cooking, flip/stir, and serve completed dishes",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "cooking time management game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Click or tap to initiate cooking for different recipes",
+        "Mid-cooking interactions (flip, stir, add ingredients) at specific timer points",
+        "Serve button appears when dish is ready to be completed"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Display score, high score, and game over state when player fails too many dishes",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "game"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Current score displays prominently during gameplay",
+        "High score persists across game sessions",
+        "Game over screen shows final score with option to restart"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Design a warm, vibrant kitchen-themed visual style with playful food illustrations and energetic animations",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Cohesive visual theme with warm colors (oranges, reds, yellows) evoking a busy kitchen",
+        "Consistent typography that feels playful and approachable",
+        "Smooth animations for cooking actions and timer countdowns"
+      ]
+    }
+  ],
+  "constraints": [
+    "Game must be playable without requiring code knowledge from the player",
+    "All game logic must run in the browser without external dependencies"
+  ],
+  "nonGoals": [
+    "Multiplayer functionality",
+    "Recipe creation or customization by players",
+    "Real-world cooking instructions or educational content"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Colorful kitchen background with stoves and cooking stations illustration (kitchen-bg.dim_1200x800.png)",
+      "Cartoon pot with boiling water animation-ready sprite (pot.dim_256x256.png)",
+      "Cartoon frying pan sprite (pan.dim_256x256.png)",
+      "Steak illustration in various cooking stages (steak.dim_128x128.png)",
+      "Pasta dish illustration (pasta.dim_128x128.png)",
+      "Soup bowl illustration (soup.dim_128x128.png)",
+      "Timer icon with clock face (timer-icon.dim_64x64.png)"
+    ],
+    "edits": []
+  }
+}

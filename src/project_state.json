@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Cooking time management game (no-code app)",
+  "architectural_notes": [
+    "No-code implementation required"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Colorful kitchen background with stoves and cooking stations illustration (kitchen-bg.dim_1200x800.png)\n- Cartoon pot with boiling water animation-ready sprite (pot.dim_256x256.png)\n- Cartoon frying pan sprite (pan.dim_256x256.png)\n- Steak illustration in various cooking stages (steak.dim_128x128.png)\n- Pasta dish illustration (pasta.dim_128x128.png)\n- Soup bowl illustration (soup.dim_128x128.png)\n- Timer icon with clock face (timer-icon.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-game-where-players-manage-multiple-cooking-timers-for-different-dishes-simultaneously",
+      "title": "Create a game where players manage multiple cooking timers for different dishes simultaneously",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-visual-cooking-station-interface-where-players-can-see-all-active-dishes-and-their-timers",
+      "title": "Implement a visual cooking station interface where players can see all active dishes and their timers",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-player-interaction-controls-to-start-cooking-flip-stir-and-serve-completed-dishes",
+      "title": "Add player interaction controls to start cooking, flip/stir, and serve completed dishes",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-score-high-score-and-game-over-state-when-player-fails-too-many-dishes",
+      "title": "Display score, high score, and game over state when player fails too many dishes",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-warm-vibrant-kitchen-themed-visual-style-with-playful-food-illustrations-and-energetic-animations",
+      "title": "Design a warm, vibrant kitchen-themed visual style with playful food illustrations and energetic animations",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create cooking time management game",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create game mechanics where dishes burn or fail if not completed in time, affecting player score",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Implement progressive difficulty with increasing number of simultaneous dishes and faster timers",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "2d",
+  "projectName": "Cooking Time Management Game",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

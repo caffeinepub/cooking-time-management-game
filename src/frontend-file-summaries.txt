@@ -1,0 +1,18 @@
+{
+  "frontend/src/types/game.ts": "Defines TypeScript types for the cooking game including DishType, Recipe, CookingAction, ActiveDish, GameState, and exports RECIPES array with steak, pasta, and soup recipes.",
+  "frontend/src/hooks/useGameState.ts": "Custom hook managing all game state logic including starting games, cooking dishes, performing actions, updating timers via requestAnimationFrame, and handling game over conditions with proper null initialization for refs.",
+  "frontend/src/hooks/useHighScore.ts": "Custom hook for fetching and updating high scores from the backend using React Query with proper cache invalidation.",
+  "frontend/src/hooks/useQueries.ts": "Contains React Query hook for fetching high score data from the backend actor.",
+  "frontend/src/components/Game/DishVisual.tsx": "Component rendering dish images with cooking progress animations, status-based styling, and visual effects for action-needed and burned states.",
+  "frontend/src/components/Game/DishTimer.tsx": "Component displaying countdown timer with progress bar, color-coded based on time remaining and dish status.",
+  "frontend/src/components/Game/CookingActions.tsx": "Component rendering action buttons (flip, stir, serve) with appropriate icons and styling based on action type.",
+  "frontend/src/components/Game/CookingStation.tsx": "Component representing a single cooking station that displays either an empty station or an active dish with timer, visual, and action buttons.",
+  "frontend/src/components/Game/RecipeSelector.tsx": "Component displaying available recipes as clickable cards that start cooking at the first available station.",
+  "frontend/src/components/Game/ScoreDisplay.tsx": "Component showing current score, high score, remaining lives (hearts), and current level in a styled header bar.",
+  "frontend/src/components/Game/GameOver.tsx": "Modal component displayed when game ends, showing final score, high score comparison, new high score celebration, and restart button.",
+  "frontend/src/components/Game/GameBoard.tsx": "Main game component orchestrating all game elements including menu screen, cooking stations grid, recipe selector, score display, and game over modal.",
+  "frontend/src/components/Footer.tsx": "Footer component with caffeine.ai attribution link including UTM parameters and copyright notice.",
+  "frontend/src/App.tsx": "Root application component rendering GameBoard and Footer in a flex column layout.",
+  "frontend/src/index.css": "Global styles with warm kitchen-themed OKLCH color palette, custom kitchen background utility, gradient title styling, and cooking animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with kitchen color palette (warm oranges, reds, yellows), Inter font family, custom success/warning colors, and cooking-themed animations."
+}

@@ -1,0 +1,106 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-game-where-players-manage-multiple-cooking-timers-for-different-dishes-simultaneously",
+      "featureTitle": "Create a game where players manage multiple cooking timers for different dishes simultaneously",
+      "files": [
+        "frontend/src/components/Game/GameBoard.tsx",
+        "frontend/src/hooks/useGameState.ts",
+        "frontend/src/types/game.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-visual-cooking-station-interface-where-players-can-see-all-active-dishes-and-their-timers",
+      "featureTitle": "Implement a visual cooking station interface where players can see all active dishes and their timers",
+      "files": [
+        "frontend/src/components/Game/CookingStation.tsx",
+        "frontend/src/components/Game/DishTimer.tsx",
+        "frontend/src/components/Game/DishVisual.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-player-interaction-controls-to-start-cooking-flip-stir-and-serve-completed-dishes",
+      "featureTitle": "Add player interaction controls to start cooking, flip/stir, and serve completed dishes",
+      "files": [
+        "frontend/src/components/Game/CookingActions.tsx",
+        "frontend/src/components/Game/CookingStation.tsx",
+        "frontend/src/components/Game/RecipeSelector.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-score-high-score-and-game-over-state-when-player-fails-too-many-dishes",
+      "featureTitle": "Display score, high score, and game over state when player fails too many dishes",
+      "files": [
+        "frontend/src/components/Game/GameBoard.tsx",
+        "frontend/src/components/Game/GameOver.tsx",
+        "frontend/src/components/Game/ScoreDisplay.tsx",
+        "frontend/src/hooks/useHighScore.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-warm-vibrant-kitchen-themed-visual-style-with-playful-food-illustrations-and-energetic-animations",
+      "featureTitle": "Design a warm, vibrant kitchen-themed visual style with playful food illustrations and energetic animations",
+      "files": [
+        "frontend/src/components/Game/GameBoard.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,2 +1,3 @@
-# cooking-time-management-game
-Exported from Caffeine project: Cooking Time Management Game
+## Cooking Time Management Game
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
